@@ -1,13 +1,5 @@
 {
   "schema": 1,
-  "revision": 1,
-  "notice": {
-    "id": "test-1",
-    "level": "warn",
-    "message": {
-      "en": "Test notice from engine config (will be removed)",
-      "km": "សារសាកល្បង"
-    },
-    "dismissible": true
-  }
+  "revision": 2,
+  "notice": null
 }
