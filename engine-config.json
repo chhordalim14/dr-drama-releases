@@ -1,12 +1,5 @@
 {
   "schema": 1,
-  "revision": 3,
-  "notice": {
-    "id": "notice-202611290537",
-    "level": "warn",
-    "message": {
-      "en": "Search is down, fix coming"
-    },
-    "dismissible": true
-  }
+  "revision": 4,
+  "notice": null
 }
